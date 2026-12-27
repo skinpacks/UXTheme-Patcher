@@ -2,20 +2,18 @@
 
 UXTheme Patcher is a Windows customization utility intended to patch Windows theme-signature requirements so that users can apply third-party visual styles.
 
-The official project website describes support for Windows 10 and Windows 11. Compatibility can depend on the exact Windows build and update level; check the official site and package documentation before use.
+The official project website describes support for Windows 10 and Windows 11. Compatibility can depend on the exact Windows build and update level; check the package documentation before use.
 
 ## Downloads
 
-The following download links are provided by the project's official website:
+The project packages supplied for publication are:
 
-| Windows version | Package | Download |
-|---|---|---|
-| Windows 11 | Installer | [UXThemePatcher11_installer.rar](https://uxthemepatcher.com/UXThemePatcher11_installer.rar) |
-| Windows 11 | Portable | [uxthemepatcher11_portable.rar](https://uxthemepatcher.com/uxthemepatcher11_portable.rar) |
-| Windows 10 | Installer | [UXThemePatcher10_installer.rar](https://uxthemepatcher.com/UXThemePatcher10_installer.rar) |
-| Windows 10 | Portable | [uxthemepatcher10_portable.rar](https://uxthemepatcher.com/uxthemepatcher10_portable.rar) |
+| Package | Contents |
+|---|---|
+| `UXThemePatcher_installer.zip` | Windows 10 and Windows 11 installer archives (RAR format) |
+| `uxthemepatcher_portable.zip` | Windows 10 and Windows 11 portable folders, including command scripts and supporting files |
 
-**Important:** These are external downloads hosted on the official project website. They are not stored or mirrored in this GitHub repository. The files have not yet been independently inspected or verified from this repository.
+**Note:** These package names describe the files prepared for this project. The ZIP archives are not yet attached to this GitHub repository or published as GitHub Release assets.
 
 ## Before you use it
 
@@ -23,7 +21,7 @@ The following download links are provided by the project's official website:
 - Read the included instructions and make sure the package matches your Windows version and build.
 - System customization tools of this type may modify protected Windows system components and may require administrator privileges.
 - Keep Windows Security and other security protections enabled. Do not disable antivirus protection to install or run this software.
-- After major Windows updates, compatibility may change. Check the official website for updated guidance.
+- After major Windows updates, compatibility may change.
 
 Use the tool only if you understand the system-level changes it makes. You are responsible for deciding whether to apply those changes to your system.
 
@@ -33,7 +31,7 @@ Use the tool only if you understand the system-level changes it makes. You are r
 
 ## Project status and version
 
-The exact application version/build and package contents have not yet been verified from the downloadable archives. No version number is asserted here.
+The supplied ZIP archives passed ZIP integrity checks. Their embedded installer RAR archives and executable files have not been independently unpacked, executed, or security-scanned. No application version number is asserted here.
 
 ## License and third-party components
 
