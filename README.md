@@ -1,5 +1,7 @@
 # UXTheme Patcher
 
+<img width="652" height="509" alt="Untitled" src="https://github.com/user-attachments/assets/95c43804-abc9-4536-8af7-5fe1de528db1" />
+
 UXTheme Patcher is a Windows customization utility that patches Windows theme-signature requirements, allowing Windows 10 and Windows 11 users to apply compatible third-party visual styles.
 
 Compatibility depends on the Windows version, build, and update level. Read the instructions included with your package and confirm compatibility before making changes.
