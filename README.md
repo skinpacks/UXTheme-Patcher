@@ -58,7 +58,6 @@ Try these checks:
 
 The patcher may work with Windows theme-related components such as:
 
-- `uxtheme.dll`
 - `UXInit.dll`
 - `themeui.dll`
 
@@ -76,9 +75,7 @@ Before trying again:
 4. Make sure you are using an administrator account if the instructions require it.
 5. Avoid manually changing ownership or permissions of Windows system files unless you understand the consequences and are following trusted, version-appropriate guidance.
 
-The theme-related files may be located in `C:\Windows\System32\`, including `uxtheme.dll`, `UXInit.dll`, and `themeui.dll`.
-
-For background on Windows file ownership and permissions, see this [Windows file ownership tutorial](https://winaero.com/blog/how-to-take-ownership-and-get-full-access-to-files-and-folders-in-windows-10/). Incorrect permission changes can make Windows unstable; create a restore point first and seek experienced help if unsure.
+The theme-related files may be located in `C:\Windows\System32\`, including `UXInit.dll`, and `themeui.dll`.
 
 ### Problem — Windows displays a black screen or restarts after applying a theme
 
@@ -90,8 +87,6 @@ If Windows is still accessible:
 2. Check that the theme supports your Windows version and display resolution.
 3. Check whether the theme developer documents support for your DPI scaling setting.
 4. Remove or stop using the incompatible theme and contact its developer for an updated version.
-
-You can find themes with high-DPI support at [Virtual Customs](https://virtualcustoms.net/forumdisplay.php/1293-Moonnique-s-Ported-Themes).
 
 If Windows is not accessible, use Windows Recovery Environment or Safe Mode where available. Do not continue applying themes until the underlying issue is resolved.
 
@@ -105,8 +100,6 @@ Possible recovery steps:
 2. If Windows is accessible, check Windows Power Options and temporarily turn off Fast Startup, then perform a full shutdown and start the computer again.
 3. If the patcher provides a recovery or restore option, use it according to its instructions.
 4. If Windows remains unusable, consider an appropriate Windows Recovery option or an in-place repair installation. Reinstalling Windows should be a last resort.
-
-For additional community recovery guidance, see this [Windows black-screen recovery tutorial](https://www.tenforums.com/customization/76077-ultrauxthemepatcher-recover-black-grey-screen-windows-8-10-a.html).
 
 Recovery steps can vary by Windows version and by the cause of the problem. If you are unsure, seek qualified technical assistance before changing system files.
 
